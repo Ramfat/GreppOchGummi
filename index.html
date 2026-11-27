@@ -16,7 +16,8 @@
   <link rel="canonical" href="https://greppochgummi.se/" />
 
   <!-- Open Graph / Social Media -->
-  <meta property="og:type" content="business.business" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#161A20" />
   <meta property="og:title" content="Grepp &amp; Gummi Kumla | Däckbyte &amp; Däckservice | Öppet 07–22" />
   <meta property="og:description"
     content="Snabbt och säkert hjulskifte på Västra Drottninggatan 23 i Kumla. Vi har öppet 07:00–22:00 alla dagar i veckan. Boka enkelt online!" />
@@ -145,11 +146,13 @@
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "name": "Grepp & Gummi",
+    "description": "Lokal däck- och fälgverkstad på Västra Drottninggatan 23 i Kumla. Snabbt hjulskifte, balansering, montering och däckservice öppet 07:00–22:00 alla dagar.",
     "image": "https://greppochgummi.se/assets/workshop-hero.jpg",
     "@id": "https://greppochgummi.se/#business",
     "url": "https://greppochgummi.se/",
     "telephone": "+46706574948",
     "priceRange": "$$",
+    "hasMap": "https://www.google.com/maps/dir/?api=1&destination=V%C3%A4stra+Drottninggatan+23,+692+34+Kumla,+Sverige",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Västra Drottninggatan 23",
@@ -162,6 +165,12 @@
       "latitude": 59.1272,
       "longitude": 15.1436
     },
+    "areaServed": [
+      { "@type": "City", "name": "Kumla" },
+      { "@type": "City", "name": "Hallsberg" },
+      { "@type": "City", "name": "Örebro" },
+      { "@type": "AdministrativeArea", "name": "Närke" }
+    ],
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -169,7 +178,60 @@
         "opens": "07:00",
         "closes": "22:00"
       }
-    ]
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Däckservice & Hjulskifte",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hjulskifte + Balansering",
+            "url": "https://greppochgummi.se/hjulskifte-kumla/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hjulskifte / Däckbyte",
+            "url": "https://greppochgummi.se/hjulskifte-kumla/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hjulbalansering",
+            "url": "https://greppochgummi.se/balansering-kumla/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Däck & Fälg Montering",
+            "url": "https://greppochgummi.se/#tjanster"
+          }
+        }
+      ]
+    },
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://greppochgummi.se/#boka-tid",
+        "actionPlatform": [
+          "http://schema.org/DesktopWebPlatform",
+          "http://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "Reservation",
+        "name": "Boka däckservice hos Grepp & Gummi"
+      }
+    }
   }
   </script>
 </head>
@@ -367,7 +429,8 @@
   <section id="hero" class="relative bg-brand-asphalt text-white overflow-hidden border-b-2 border-brand-yellow/60">
     <!-- Workshop background photo with scroll parallax -->
     <div class="absolute inset-0 pointer-events-none overflow-hidden select-none">
-      <img id="hero-parallax-img" src="assets/workshop-hero.jpg" alt=""
+      <img id="hero-parallax-img" src="assets/workshop-hero.jpg"
+        alt="Grepp &amp; Gummi däckverkstad på Västra Drottninggatan 23 i Kumla"
         class="w-full h-[125%] -top-[10%] absolute object-cover object-right md:object-center grayscale contrast-125 brightness-90 opacity-40 filter blur-[1.5px] will-change-transform" />
     </div>
 
@@ -654,7 +717,7 @@
               Vårt mest rekommenderade och populära val! Komplett skifte av 4 hjul kombinerat med professionell
               balansering för vibrationsfri körning och jämnare däckslitage.
             </p>
-            <div class="mb-4">
+            <div class="mb-4 flex flex-wrap items-center gap-2">
               <button type="button" onclick="switchCalService('endast-balansering', true)"
                 class="group inline-flex items-center gap-1.5 text-xs text-slate-600 bg-slate-100 hover:bg-brand-yellow/20 hover:text-brand-asphalt rounded-lg px-2.5 py-1.5 font-medium transition-colors cursor-pointer border border-transparent hover:border-brand-yellow/40">
                 <span
@@ -662,6 +725,10 @@
                 <span>Boka endast balansering</span>
                 <span class="text-brand-amber font-bold group-hover:translate-x-0.5 transition-transform">→</span>
               </button>
+              <a href="/balansering-kumla/"
+                class="text-xs font-semibold text-slate-500 hover:text-brand-asphalt underline underline-offset-2">
+                Om balansering
+              </a>
             </div>
           </div>
 
@@ -700,10 +767,16 @@
             <h3 class="font-display font-extrabold text-xl text-brand-asphalt mb-2">
               Hjulskifte / Däckbyte
             </h3>
-            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            <p class="text-slate-600 text-sm leading-relaxed mb-3">
               Byte från sommar- till vinterdäck (eller vice versa), noggrann kontroll av däcktryck, mönsterdjup samt
               korrekt momentdragning.
             </p>
+            <div class="mb-4">
+              <a href="/hjulskifte-kumla/"
+                class="text-xs font-semibold text-slate-600 hover:text-brand-asphalt underline underline-offset-2">
+                Läs mer om hjulskifte i Kumla →
+              </a>
+            </div>
           </div>
 
           <div class="pt-4 border-t border-slate-100 space-y-3">
@@ -878,11 +951,15 @@
               </li>
             </ul>
 
-            <div class="pt-2">
+            <div class="pt-2 space-y-2.5">
               <a href="#boka-tid" onclick="switchCalService('hjulskifte', true)"
                 class="w-full py-3.5 px-5 rounded-xl bg-brand-yellow hover:bg-brand-yellowHover text-brand-asphalt font-display font-extrabold text-sm uppercase tracking-wide flex items-center justify-center gap-2 transition-all cursor-pointer">
                 <span>Säkra din tid för skifte</span>
                 <span>→</span>
+              </a>
+              <a href="/dackguide/"
+                class="block text-center text-xs font-semibold text-slate-300 hover:text-brand-yellow underline underline-offset-4 transition-colors">
+                Läs hela vår däckguide med vanliga frågor →
               </a>
             </div>
           </div>
@@ -1166,8 +1243,10 @@
           <h3 class="font-display font-extrabold text-sm uppercase tracking-wider text-white mb-4">Snabblänkar</h3>
           <ul class="space-y-2.5 text-sm">
             <li><a href="#tjanster" class="hover:text-brand-yellow transition-colors">Våra tjänster</a></li>
+            <li><a href="/hjulskifte-kumla/" class="hover:text-brand-yellow transition-colors">Hjulskifte i Kumla</a></li>
+            <li><a href="/balansering-kumla/" class="hover:text-brand-yellow transition-colors">Hjulbalansering i Kumla</a></li>
+            <li><a href="/dackguide/" class="hover:text-brand-yellow transition-colors">Däckguide: Datum &amp; Regler</a></li>
             <li><a href="#om-oss" class="hover:text-brand-yellow transition-colors">Om Grepp &amp; Gummi</a></li>
-            <li><a href="#dackguide" class="hover:text-brand-yellow transition-colors">Däckguide</a></li>
             <li><a href="#boka-tid" class="hover:text-brand-yellow transition-colors">Boka tid online</a></li>
             <li><a href="#kontakt" class="hover:text-brand-yellow transition-colors">Kontakt &amp; Hitta hit</a></li>
           </ul>
