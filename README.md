@@ -2,7 +2,7 @@
 
 Välkommen till den officiella webbplatsen för **Grepp & Gummi**, en lokal däck- och fälgverkstad på **Västra Drottninggatan 23 i Kumla**.
 
-Webbplatsen är en modern, responsiv och konverteringsoptimerad one-page-lösning som är **100% kundfokuserad**. Den lyfter fram verkstadens viktigaste kundfördelar: de generösa öppettiderna (**Måndag–Söndag: 07:00–22:00**), snabbt hjulskifte, balansering, däckguide och ett smidigt online-bokningssystem integrerat direkt via **Cal.com**.
+Webbplatsen är en modern, responsiv och konverteringsoptimerad one-page-lösning som är **100% kundfokuserad**. Den lyfter fram verkstadens viktigaste kundfördelar: generösa tider med god tillgänglighet, snabbt hjulskifte, balansering, däckguide och ett smidigt online-bokningssystem integrerat direkt via **Cal.com**.
 
 ---
 
@@ -10,22 +10,19 @@ Webbplatsen är en modern, responsiv och konverteringsoptimerad one-page-lösnin
 
 1. **Strikt Kundfokuserat Gränssnitt:**
    - Inga interna adminmenyer, exportknappar eller onödig administration visas för kunden.
-   - Allt är utformat för att en bilägare snabbt ska kunna hitta verkstaden, se öppettider, välja rätt däckservice och boka en tid på under 60 sekunder.
+   - Allt är utformat för att en bilägare snabbt ska kunna hitta verkstaden, välja rätt däckservice och boka en ledig tid på under 60 sekunder.
 
 2. **Visuell Identitet från Verkstadsskylten i Kumla:**
    - Varm verkstadsgul/amber (`#E5A93C`) och djup asfalt/grafit (`#161A20` / `#1E232B`).
    - Digital replika av Grepp & Gummis takskylt med däckmönster och klickbart telefonnummer (`070-657 49 48`).
    - Tydliga tjänstekort med tidsåtgång och tydlig information.
 
-3. **Realtidsindikator för Öppettider:**
-   - Automatisk avkänning av klockslag: Visar en pulserande grön lampa `"Öppet nu (07:00–22:00)"` under dagtid och `"Öppnar kl. 07:00 imorgon"` under natten.
-
-4. **Strukturerade Tjänster & Svensk Däckguide:**
+3. **Strukturerade Tjänster & Svensk Däckguide:**
    - **Hjulskifte + Balansering (★ Populärast & Bästa valet):** Vårt mest rekommenderade val för stabil och skakfri motorvägskörning samt jämnare däckslitage.
    - **Hjulskifte / Däckbyte (Standard):** Kontroll av lufttryck, mönsterdjup och momentdragning.
    - **Endast Balansering:** Separat maskinell balansering av 4 hjul vid vibrationer.
    - **Däck & Fälg:** Helhetsservice, montering, punkteringshjälp och rådgivning.
-   - **Drop-in & Akuttid:** Möjlighet till drop-in och snabb hjälp mellan 07:00 och 22:00.
+   - **Drop-in & Akuttid:** Möjlighet till drop-in i mån av tid via telefon.
    - Komplett däckguide med lagstadgade datum i Sverige (1 dec – 31 mar för vinterdäck, 1 okt – 15 apr för dubbdäck, 1,6 mm vs 3 mm mönsterdjup).
 
 5. **Mobilanpassad & Thumb-Friendly UX:**
@@ -50,7 +47,7 @@ Bokningsgränssnittet är direkt inbäddat via [Cal.com](https://cal.com) i ljus
 
 ### Så fungerar kundflödet:
 1. **Steg 1 — Tjänsteflikar:** Kunden klickar på önskad tjänst (eller klickar på "Boka" under respektive tjänstekort på sidan).
-2. **Steg 2 — Interaktiv Kalender:** Cal.coms månadsvy visar automatiskt lediga tider mellan 07:00 och 22:00.
+2. **Steg 2 — Interaktiv Kalender:** Cal.coms månadsvy visar automatiskt aktuella lediga tider enligt verkstadens schema i Cal.com.
 3. **Steg 3 — Bokning:** Kunden anger namn, e-post, telefonnummer och eventuella önskemål.
 4. **Steg 4 — Direktbekräftelse:** Cal.com skickar automatiskt en kalenderinbjudan och bekräftelse till kunden och verkstaden.
 
@@ -97,4 +94,4 @@ python3 -m http.server 8080
 - **Företag:** Grepp & Gummi
 - **Verkstad:** Västra Drottninggatan 23, 692 34 Kumla, Sverige
 - **Telefon:** 070-657 49 48 (`tel:0706574948`)
-- **Öppettider:** Måndag – Söndag: 07:00 – 22:00
+- **Tider & Bokning:** Styrs direkt via Cal.com (`#boka-tid`)
